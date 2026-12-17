@@ -17,7 +17,7 @@ jobs:
       # always pin actions to a SHA hash to mitigate against supply chain attacks
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
 
-      - uses: derkork/kannich-action@302322e072715e74738f589ead3c167a5735ae35 #v1
+      - uses: derkork/kannich-action@4c72ee1cd8280bca530e66eb060f7716dbc8ff3b # v1.1.0
         with:
           image: derkork/kannich@sha256:a23067a63c1943b4f24a96bf9841279c2895ce97cc7565133773f6814ae8281e # 0.11.0-0.10.0
           executions: |
@@ -60,7 +60,7 @@ The action automatically saves and restores the Kannich build cache between runs
 Use the `env` input to pass any additional environment variables to Kannich:
 
 ```yaml
-- uses: derkork/kannich-action@302322e072715e74738f589ead3c167a5735ae35 # v1
+- uses: derkork/kannich-action@4c72ee1cd8280bca530e66eb060f7716dbc8ff3b # v1.1.0
   with:
     image: derkork/kannich@sha256:<digest>
     executions: build
@@ -76,7 +76,7 @@ Lines starting with `#` and empty lines are ignored.
 If `kannichw` is not at the repository root, set `kannichw-path`:
 
 ```yaml
-- uses: derkork/kannich-action@302322e072715e74738f589ead3c167a5735ae35 # v1
+- uses: derkork/kannich-action@4c72ee1cd8280bca530e66eb060f7716dbc8ff3b # v1.1.0
   with:
     image: derkork/kannich@sha256:a23067a63c1943b4f24a96bf9841279c2895ce97cc7565133773f6814ae8281e #0.11.0-0.10.0
     kannichw-path: ./services/backend/kannichw
